@@ -30,11 +30,13 @@ const Navbar = () => {
         {/* Recruiter links */}
         {user?.role === 'recruiter' && (
           <>
+            <Link to="/company" style={styles.link}>Company</Link>
             <Link to="/post-job" style={styles.link}>Post Job</Link>
+            <Link to="/my-jobs" style={styles.link}>My Jobs</Link>
             <Link to="/applicants" style={styles.link}>Applicants</Link>
           </>
         )}
-
+        
         {/* Admin links */}
         {user?.role === 'admin' && (
           <Link to="/admin/companies" style={styles.link}>Approve Companies</Link>
